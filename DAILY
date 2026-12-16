@@ -1,0 +1,11 @@
+#MY HACKING DIALY 
+14 décembre 2026 : TryHackMe, introduction à la sécurité offensive
+Une page cachée n'est pas une page protégée : on peut toujours la retrouver.
+Cacher une page ne suffit pas comme protection. Toute page sensible doit avoir un mot de passe, même si elle est cachée.
+Côté offensif, on cherche des failles pour savoir où un système est faible.
+15 décembre 2026 : TryHackMe, introduction à la sécurité défensive
+Étape 1 : des outils de surveillance détectent et alertent quand une cyberattaque a lieu.
+Étape 2 : réagir vite pour arrêter l'attaque, comme on arrête une hémorragie. On change les mots de passe, on isole le système, on protège et on répare la faille.
+Étape 3 : comprendre l'attaque en profondeur. Comment l'attaquant est entré, par où, avec quelle méthode et quels outils. On cherche aussi si c'est un groupe connu, et on note le maximum d'informations.
+Étape 4 : rédiger un premier rapport interne avec le type d'attaque, l'heure, le point d'entrée, ce qui a été touché et les pertes.
+Étape 5 : rédiger un second rapport détaillé pour les autorités, comme la police cyber, ou pour les médias.
